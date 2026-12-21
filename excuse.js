@@ -3,13 +3,13 @@ const excuses = [
     "My keyboard is on strike.",
     "I was debugging my coffee.",
     "My Wi-Fi was emotionally unavailable.",
-    "My CI/CD pipeline ate my homework."
+    "My CI/CD pipeline ate my homework.",
     "My Deployment pipeline needed emmotional support."
     
 ];
 
 function getExcuse(index){
-    return excuses[index + 1] || "No excuse found!";
+    return excuses[index] || "No excuse found!";
 }
 
 function generateExcuse(){
