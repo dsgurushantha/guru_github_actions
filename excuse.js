@@ -4,6 +4,8 @@ const excuses = [
     "I was debugging my coffee.",
     "My Wi-Fi was emotionally unavailable.",
     "My CI/CD pipeline ate my homework."
+    "My Deployment pipeline needed emmotional support."
+    
 ];
 
 function getExcuse(index){
