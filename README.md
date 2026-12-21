@@ -130,52 +130,7 @@ YAML is written name:value
 
 ![alt text](image-54.png)
 
+![alt text](image-55.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![alt text](image-56.png)
 
